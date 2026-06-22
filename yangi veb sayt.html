@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yangi Mahalla</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav>
+            <div class="logo">Yangi Mahalla</div>
+            <ul>
+                <li><a href="#">Bosh sahifa</a></li>
+                <li><a href="#">Yangiliklar</a></li>
+                <li><a href="#">Xizmatlar</a></li>
+                <li><a href="#">Bog'lanish</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <h1>Yangi Mahalla portaliga xush kelibsiz!</h1>
+            <p>Mahallamiz yangiliklari va e'lonlaridan xabardor bo'ling.</p>
+            <button id="cta-btn">Batafsil ma'lumot</button>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Yangi Mahalla. Barcha huquqlar himoyalangan.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+}
+
+header {
+    background-color: #2c3e50;
+    color: white;
+    padding: 1rem 0;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+}
+
+.hero {
+    text-align: center;
+    padding: 100px 20px;
+    background-color: #ffffff;
+}
+
+button {
+    padding: 10px 20px;
+    background-color: #27ae60;
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+button:hover {
+    background-color: #219150;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #2c3e50;
+    color: white;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+}
+document.addEventListener('DOMContentLoaded', () => {
+    const button = document.getElementById('cta-btn');
+
+    button.addEventListener('click', () => {
+        alert('Yangi Mahalla saytiga xush kelibsiz! Bizning mahallamiz rivojlanmoqda.');
+    });
+});
